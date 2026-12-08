@@ -1,31 +1,34 @@
 version: '3.8'
 services:
   internetbanking:
-    image: trainerreyaz/ib-image:latest
+    image: shivamronghe/ib-image:latest
     ports:
       - "81:80"
     deploy:
       replicas: 3
     volumes:
       - /var/lib/internetbanking
+
   mobilebanking:
-    image: trainerreyaz/mb-image:latest
+    image: shivamronghe/mb-image:latest
     ports:
       - "82:80"
     deploy:
       replicas: 3
     volumes:
       - /var/lib/mobilebanking
+
   insurance:
-    image: trainerreyaz/insurance-image:latest
+    image: shivamronghe/insurance-image:latest
     ports:
       - "83:80"
     deploy:
       replicas: 3
     volumes:
       - /var/lib/insurance
+
   loan:
-    image: trainerreyaz/loans-image:latest
+    image: shivamronghe/loans-image:latest
     ports:
       - "84:80"
     deploy:
